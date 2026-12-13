@@ -3,7 +3,7 @@
 > **KC ChatGPT PLUS 訂閱開通平台**  
 > 使用者貼上 Session 與兌換 CDK 後，可使用本地 Stripe 自動化流程，或啟用第三方代充 API 建立並輪詢代充訂單。  
 > 配套管理後台：卡池管理、CDK 管理、任務監控、帳單稽核、第三方代充積分與套餐狀態、並發控制。
-
+> 注意：本项目不在维护
 | 开发者 | TG | 
 |--------|-----|
 | **KC** | KcCatk |
@@ -12,7 +12,9 @@
 
 > ## 加入 Telegram 社群
 > **[點此加入 AI科研組 Telegram 群組](https://t.me/+xPBORDjtky9mM2Mx)**
-
+>
+> GPT新版协议：kcgpt.vpss.eu.cc
+> Gemini正价代充协议：Gemini.vpss.eu.cc
 ---
 
 ## 这是什么
