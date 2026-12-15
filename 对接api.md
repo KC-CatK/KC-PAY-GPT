@@ -13,7 +13,7 @@
 ### 1.1 Base URL
 
 ```text
-https://gogpt.id88.icu/api/v1
+https://kcgpt.vpss.eu.cc/api/v1
 ```
 
 若使用其他部署域名，請替換主機部分，路徑 `/api/v1` 不變。
@@ -21,7 +21,7 @@ https://gogpt.id88.icu/api/v1
 以下範例使用環境變數：
 
 ```bash
-export BASE_URL="https://gogpt.id88.icu/api/v1"
+export BASE_URL="https://kcgpt.vpss.eu.cc/api/v1"
 export GPTK="gptk_your_api_key"
 ```
 
